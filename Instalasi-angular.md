@@ -7,4 +7,7 @@ Langkah-langkah Instalasi angular CLI
 untuk mengetahui nodejs sudah terinstal dengan mengetikkan perintah node -v dan npm -v seperti gambar dibawah ini
 ![3](https://user-images.githubusercontent.com/62321290/77830252-dfdc3480-7159-11ea-8e05-e5a91b7e032b.png)
 2. kemudia untuk mengetahui versi angularCLI pada nodejs dengan memanggil perintah ng --version
+![4](https://user-images.githubusercontent.com/62321290/77830316-3c3f5400-715a-11ea-996e-06b3f42f1735.png)
+3. lalu buka cmd untuk membuat project baru dengan perintah ng new PROJECT_NAME. Perintah ini akan membuat folder project Angular Anda dengan cepat. Setelah membuat folder project, Angular CLI juga akan memasangkan kan dependensi yang dibutuhkan secara otomatis sehingga biasanya proses ini akan memakan waktu yang cukup lama tergantung pada kondisi dan kecepatan internet.
+
   
