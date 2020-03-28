@@ -17,6 +17,8 @@ tunggu hingga project yang kita buat selesai
 5. untuk melihat project yang sudah kita buat dapat mengakses dibrowser dengan mengetik localhost:4200, kemudian muncul project yang telah kita buat, dan jangan menutup cmd yang kita buat project tadi.
 ![6](https://user-images.githubusercontent.com/62321290/77830699-ddc7a500-715c-11ea-8c1a-53e82c14354c.png)
 6. langkah selanjutnya membuka folder project yang telah kita buat C:\Users\HP\Tekweb1800016024> lalu pilih folder src 
+![7](https://user-images.githubusercontent.com/62321290/77830865-25026580-715e-11ea-8fc6-6d783231d999.png)
+
 
 
   
