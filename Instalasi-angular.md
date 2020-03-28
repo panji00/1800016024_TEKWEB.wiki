@@ -21,7 +21,9 @@ tunggu hingga project yang kita buat selesai
 ![8](https://user-images.githubusercontent.com/62321290/77832422-8af3ea80-7168-11ea-89fe-3a5d66756597.png)
 Diatas adalah tampilan utama pada project yang kita buat
 7. lalu buka file app di sublime text, kemudian buat file baru dengan nama Halama-utama.html lalu disave
-
+![9](https://user-images.githubusercontent.com/62321290/77832542-795f1280-7169-11ea-87ba-eb3e5a4efaf7.png)
+![10](https://user-images.githubusercontent.com/62321290/77832549-7fed8a00-7169-11ea-8526-898d256e65cf.png)
+8. mengubah file app.component.ts, kemudian pada templateUrl app.component.ts menjadi halaman-utama.html 
 
 
   
