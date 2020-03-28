@@ -26,7 +26,10 @@ Diatas adalah tampilan utama pada project yang kita buat
 8. mengubah file app.component.ts, kemudian pada templateUrl app.component.ts menjadi halaman-utama.html. Lalu save 
 ![11](https://user-images.githubusercontent.com/62321290/77832702-8defda80-716a-11ea-90cc-f1fe5586c771.png)
 9. langkah terakhir melihat kembali apakah tampilan yang pertama kita buat berubah menjadi tampilan pada Halama-utama
-
-
+![12](https://user-images.githubusercontent.com/62321290/77832786-166e7b00-716b-11ea-8298-29088412922a.png)
+awal tampilan
+![6](https://user-images.githubusercontent.com/62321290/77830699-ddc7a500-715c-11ea-8c1a-53e82c14354c.png)
+kemudian berubah
+![12](https://user-images.githubusercontent.com/62321290/77832786-166e7b00-716b-11ea-8298-29088412922a.png)
 
   
