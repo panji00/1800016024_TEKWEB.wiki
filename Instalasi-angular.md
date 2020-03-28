@@ -18,6 +18,9 @@ tunggu hingga project yang kita buat selesai
 ![6](https://user-images.githubusercontent.com/62321290/77830699-ddc7a500-715c-11ea-8c1a-53e82c14354c.png)
 6. langkah selanjutnya membuka folder project yang telah kita buat C:\Users\HP\Tekweb1800016024> lalu pilih folder src 
 ![7](https://user-images.githubusercontent.com/62321290/77830865-25026580-715e-11ea-8fc6-6d783231d999.png)
+![8](https://user-images.githubusercontent.com/62321290/77832422-8af3ea80-7168-11ea-89fe-3a5d66756597.png)
+Diatas adalah tampilan utama pada project yang kita buat
+7. lalu buka file app di sublime text, kemudian buat file baru dengan nama Halama-utama.html lalu disave
 
 
 
