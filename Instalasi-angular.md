@@ -12,6 +12,7 @@ untuk mengetahui nodejs sudah terinstal dengan mengetikkan perintah node -v dan 
 ![1](https://user-images.githubusercontent.com/62321290/77830402-b96ac900-715a-11ea-883f-d7684ad8ded0.png)
 tunggu hingga project yang kita buat selesai 
 ![2](https://user-images.githubusercontent.com/62321290/77830440-0058be80-715b-11ea-806f-a5948e443787.png)
+4. kemudian masuk ke direktori project yang kita buat lalu untuk mengetahui project yang kita buat jadi dan mengetahui localhost yang akan kita buka pada browser, dengan memanggil perintah ng serve lalu pilih y 
 
 
 
