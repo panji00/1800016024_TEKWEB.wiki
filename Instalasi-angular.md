@@ -10,6 +10,9 @@ untuk mengetahui nodejs sudah terinstal dengan mengetikkan perintah node -v dan 
 ![4](https://user-images.githubusercontent.com/62321290/77830316-3c3f5400-715a-11ea-996e-06b3f42f1735.png)
 3. lalu buka cmd untuk membuat project baru dengan perintah ng new PROJECT_NAME. Perintah ini akan membuat folder project Angular Anda dengan cepat. Setelah membuat folder project, Angular CLI juga akan memasangkan kan dependensi yang dibutuhkan secara otomatis sehingga biasanya proses ini akan memakan waktu yang cukup lama tergantung pada kondisi dan kecepatan internet.
 ![1](https://user-images.githubusercontent.com/62321290/77830402-b96ac900-715a-11ea-883f-d7684ad8ded0.png)
+tunggu hingga project yang kita buat selesai 
+![2](https://user-images.githubusercontent.com/62321290/77830440-0058be80-715b-11ea-806f-a5948e443787.png)
+
 
 
   
