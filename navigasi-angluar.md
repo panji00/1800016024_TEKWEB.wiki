@@ -4,4 +4,5 @@ Pada Praktikum hari ini kita membuat halaman Navigation dan Routes agar dapat be
 ![1](https://user-images.githubusercontent.com/62321290/78118849-c70da080-7431-11ea-875e-419748edc3c5.png)
 2. lalu membuka file project pada minggu lalu kita buat lalu, kemudian membuat folder baru tersebut yang ingin kita buat
 ![2](https://user-images.githubusercontent.com/62321290/78119504-bf9ac700-7432-11ea-8d39-48543cc8529b.png)
+![3](https://user-images.githubusercontent.com/62321290/78119757-1902f600-7433-11ea-9725-4ed7a82d9bee.png)
 
