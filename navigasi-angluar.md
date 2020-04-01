@@ -13,4 +13,5 @@ path:'home', Component: HomeComponent
 5. setelah itu buka file Halaman-utama.html, lalu hubungkan dengan file home, teori-kelas dan praktikum3 
 ![6](https://user-images.githubusercontent.com/62321290/78140823-ce927100-7454-11ea-9d08-d4d60749e3cd.png)
 6. kemudian lihat hasilnya pada browser pada localhot:4200
+![3](https://user-images.githubusercontent.com/62321290/78140841-d2be8e80-7454-11ea-8bf8-28354e656595.png)
 
