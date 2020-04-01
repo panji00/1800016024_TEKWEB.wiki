@@ -5,4 +5,12 @@ Pada Praktikum hari ini kita membuat halaman Navigation dan Routes agar dapat be
 2. lalu membuka file project pada minggu lalu kita buat lalu, kemudian membuat folder baru tersebut yang ingin kita buat
 ![2](https://user-images.githubusercontent.com/62321290/78119504-bf9ac700-7432-11ea-8d39-48543cc8529b.png)
 ![3](https://user-images.githubusercontent.com/62321290/78119757-1902f600-7433-11ea-9725-4ed7a82d9bee.png)
+3. buka sublime lalu buka app.module.ts lalu copy bagian import yang nanti kita ekspor pada bagian Routing
+
+4. kemudian buka app-routing.module.ts kemudian paste import dari app.module.ts beserta tambahan untuk path
+path:'home', Component: HomeComponent
+
+5. setelah itu buka file Halaman-utama.html, lalu hubungkan dengan file home, teori-kelas dan praktikum3 
+
+6. kemudian lihat hasilnya pada browser pada localhot:4200
 
