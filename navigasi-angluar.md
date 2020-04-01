@@ -9,7 +9,7 @@ Pada Praktikum hari ini kita membuat halaman Navigation dan Routes agar dapat be
 ![4](https://user-images.githubusercontent.com/62321290/78140804-c6d2cc80-7454-11ea-8f3f-5e46bd6486a6.png)
 4. kemudian buka app-routing.module.ts kemudian paste import dari app.module.ts beserta tambahan untuk path
 path:'home', Component: HomeComponent
-
+![5](https://user-images.githubusercontent.com/62321290/78140817-cafeea00-7454-11ea-871f-896c468f5854.png)
 5. setelah itu buka file Halaman-utama.html, lalu hubungkan dengan file home, teori-kelas dan praktikum3 
 
 6. kemudian lihat hasilnya pada browser pada localhot:4200
