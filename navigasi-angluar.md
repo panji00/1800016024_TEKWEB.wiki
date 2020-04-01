@@ -11,6 +11,6 @@ Pada Praktikum hari ini kita membuat halaman Navigation dan Routes agar dapat be
 path:'home', Component: HomeComponent
 ![5](https://user-images.githubusercontent.com/62321290/78140817-cafeea00-7454-11ea-871f-896c468f5854.png)
 5. setelah itu buka file Halaman-utama.html, lalu hubungkan dengan file home, teori-kelas dan praktikum3 
-
+![6](https://user-images.githubusercontent.com/62321290/78140823-ce927100-7454-11ea-9d08-d4d60749e3cd.png)
 6. kemudian lihat hasilnya pada browser pada localhot:4200
 
