@@ -6,7 +6,7 @@ Pada Praktikum hari ini kita membuat halaman Navigation dan Routes agar dapat be
 ![2](https://user-images.githubusercontent.com/62321290/78119504-bf9ac700-7432-11ea-8d39-48543cc8529b.png)
 ![3](https://user-images.githubusercontent.com/62321290/78119757-1902f600-7433-11ea-9725-4ed7a82d9bee.png)
 3. buka sublime lalu buka app.module.ts lalu copy bagian import yang nanti kita ekspor pada bagian Routing
-
+![4](https://user-images.githubusercontent.com/62321290/78140804-c6d2cc80-7454-11ea-8f3f-5e46bd6486a6.png)
 4. kemudian buka app-routing.module.ts kemudian paste import dari app.module.ts beserta tambahan untuk path
 path:'home', Component: HomeComponent
 
